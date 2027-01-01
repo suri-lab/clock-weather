@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.vercel/
+*.local
+*.log
+.DS_Store
+
+# 기상청 좌표 원본(내 컴퓨터에만 보관)
+*.xlsx
